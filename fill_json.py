@@ -28,6 +28,8 @@ def getNewDict(originalDict):
         levelID = 97459509
     elif levelID == 5004:
         levelID = 97459514
+    elif levelID == 102389658:
+        levelID = 112059085
 
     headers = {"User-Agent": ""}
     data = {"secret": "Wmfd2893gb7", "type": 0, "str": str(levelID)}
